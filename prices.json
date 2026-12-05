@@ -1,6 +1,6 @@
 {
  "date": "2026-12-05",
- "fetched": "2026-12-05T10:41+05:00",
+ "fetched": "2026-12-05T14:34+05:00",
  "source": "creditbureau.kz",
  "sourceUrl": "https://creditbureau.kz/gas-stations/",
  "avg": {
@@ -472,36 +472,6 @@
       "ai92": 247,
       "ai95": 298,
       "dt": 335
-     }
-    }
-   ]
-  },
-  "petropavlovsk": {
-   "name": "Петропавловск",
-   "date": "2026-12-05",
-   "avg": {
-    "ai92": 217,
-    "ai95": 251,
-    "dt": 271
-   },
-   "networks": [
-    {
-     "name": "S",
-     "stations": 8,
-     "prices": {
-      "ai92": 258,
-      "ai95": 313,
-      "dt": 356
-     }
-    },
-    {
-     "name": "Qazaq Oil",
-     "stations": null,
-     "prices": {
-      "ai92": 175,
-      "ai95": 189,
-      "ai98": 201,
-      "dt": 186
      }
     }
    ]
