@@ -1,6 +1,6 @@
 {
  "date": "2026-12-10",
- "fetched": "2026-12-10T11:30+05:00",
+ "fetched": "2026-12-10T14:17+05:00",
  "source": "creditbureau.kz",
  "sourceUrl": "https://creditbureau.kz/gas-stations/",
  "avg": {
@@ -399,6 +399,46 @@
       "ai95": 180,
       "ai98": 194,
       "dt": 179
+     }
+    }
+   ]
+  },
+  "ust-kamenogorsk": {
+   "name": "Усть-Каменогорск",
+   "date": "2026-12-10",
+   "avg": {
+    "ai92": 260,
+    "ai95": 315,
+    "ai98": 341,
+    "dt": 357
+   },
+   "networks": [
+    {
+     "name": "Royal Petrol",
+     "stations": 11,
+     "prices": {
+      "ai92": 259,
+      "ai95": 315,
+      "dt": 357
+     }
+    },
+    {
+     "name": "Helios",
+     "stations": 8,
+     "prices": {
+      "ai92": 261,
+      "ai95": 314,
+      "ai98": 341,
+      "dt": 357
+     }
+    },
+    {
+     "name": "Qazaq Oil",
+     "stations": null,
+     "prices": {
+      "ai92": 173,
+      "ai95": 185,
+      "dt": 186
      }
     }
    ]
