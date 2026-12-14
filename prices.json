@@ -1,6 +1,6 @@
 {
  "date": "2026-12-14",
- "fetched": "2026-12-14T14:47+05:00",
+ "fetched": "2026-12-14T19:10+05:00",
  "source": "creditbureau.kz",
  "sourceUrl": "https://creditbureau.kz/gas-stations/",
  "avg": {
@@ -383,6 +383,46 @@
     }
    ]
   },
+  "ust-kamenogorsk": {
+   "name": "Усть-Каменогорск",
+   "date": "2026-12-14",
+   "avg": {
+    "ai92": 260,
+    "ai95": 315,
+    "ai98": 341,
+    "dt": 357
+   },
+   "networks": [
+    {
+     "name": "Royal Petrol",
+     "stations": 11,
+     "prices": {
+      "ai92": 259,
+      "ai95": 315,
+      "dt": 357
+     }
+    },
+    {
+     "name": "Helios",
+     "stations": 8,
+     "prices": {
+      "ai92": 261,
+      "ai95": 314,
+      "ai98": 341,
+      "dt": 357
+     }
+    },
+    {
+     "name": "Qazaq Oil",
+     "stations": null,
+     "prices": {
+      "ai92": 173,
+      "ai95": 185,
+      "dt": 186
+     }
+    }
+   ]
+  },
   "pavlodar": {
    "name": "Павлодар",
    "date": "2026-12-13",
@@ -412,6 +452,37 @@
       "ai92": 247,
       "ai95": 298,
       "dt": 335
+     }
+    }
+   ]
+  },
+  "petropavlovsk": {
+   "name": "Петропавловск",
+   "date": "2026-12-14",
+   "avg": {
+    "ai92": 217,
+    "ai95": 251,
+    "ai98": 201,
+    "dt": 272
+   },
+   "networks": [
+    {
+     "name": "S",
+     "stations": 8,
+     "prices": {
+      "ai92": 258,
+      "ai95": 313,
+      "dt": 358
+     }
+    },
+    {
+     "name": "Qazaq Oil",
+     "stations": null,
+     "prices": {
+      "ai92": 175,
+      "ai95": 189,
+      "ai98": 201,
+      "dt": 186
      }
     }
    ]
