@@ -1,12 +1,12 @@
 {
  "date": "2026-12-18",
- "fetched": "2026-12-18T12:52+05:00",
+ "fetched": "2026-12-18T13:12+05:00",
  "source": "creditbureau.kz",
  "sourceUrl": "https://creditbureau.kz/gas-stations/",
  "avg": {
   "ai92": 192,
   "ai95": 220,
-  "ai98": 226,
+  "ai98": 228,
   "dt": 231,
   "gas": 110
  },
@@ -68,6 +68,28 @@
     }
    ]
   },
+  "astana": {
+   "name": "Астана",
+   "date": "2026-12-18",
+   "avg": {
+    "ai92": 169,
+    "ai95": 188,
+    "ai98": 196,
+    "dt": 185
+   },
+   "networks": [
+    {
+     "name": "Qazaq Oil",
+     "stations": 20,
+     "prices": {
+      "ai92": 169,
+      "ai95": 188,
+      "ai98": 196,
+      "dt": 185
+     }
+    }
+   ]
+  },
   "shymkent": {
    "name": "Шымкент",
    "date": "2026-12-18",
@@ -86,6 +108,28 @@
       "ai95": 186,
       "ai98": 199,
       "dt": 181
+     }
+    }
+   ]
+  },
+  "karaganda": {
+   "name": "Караганда",
+   "date": "2026-12-18",
+   "avg": {
+    "ai92": 170,
+    "ai95": 189,
+    "ai98": 199,
+    "dt": 186
+   },
+   "networks": [
+    {
+     "name": "Qazaq Oil",
+     "stations": null,
+     "prices": {
+      "ai92": 170,
+      "ai95": 189,
+      "ai98": 199,
+      "dt": 186
      }
     }
    ]
@@ -134,35 +178,6 @@
     }
    ]
   },
-  "ust-kamenogorsk": {
-   "name": "Усть-Каменогорск",
-   "date": "2026-12-18",
-   "avg": {
-    "ai92": 216,
-    "ai95": 250,
-    "dt": 272
-   },
-   "networks": [
-    {
-     "name": "Royal Petrol",
-     "stations": 11,
-     "prices": {
-      "ai92": 259,
-      "ai95": 315,
-      "dt": 357
-     }
-    },
-    {
-     "name": "Qazaq Oil",
-     "stations": null,
-     "prices": {
-      "ai92": 173,
-      "ai95": 185,
-      "dt": 186
-     }
-    }
-   ]
-  },
   "petropavlovsk": {
    "name": "Петропавловск",
    "date": "2026-12-18",
@@ -207,6 +222,28 @@
     }
    ]
   },
+  "uralsk": {
+   "name": "Уральск",
+   "date": "2026-12-18",
+   "avg": {
+    "ai92": 166,
+    "ai95": 180,
+    "ai98": 199,
+    "dt": 181
+   },
+   "networks": [
+    {
+     "name": "Qazaq Oil",
+     "stations": null,
+     "prices": {
+      "ai92": 166,
+      "ai95": 180,
+      "ai98": 199,
+      "dt": 181
+     }
+    }
+   ]
+  },
   "kostanaj": {
    "name": "Костанай",
    "date": "2026-12-18",
@@ -225,6 +262,28 @@
       "ai95": 187,
       "ai98": 199,
       "dt": 186
+     }
+    }
+   ]
+  },
+  "taldykorgan": {
+   "name": "Талдыкорган",
+   "date": "2026-12-18",
+   "avg": {
+    "ai92": 257,
+    "ai95": 324,
+    "ai98": 365,
+    "dt": 359
+   },
+   "networks": [
+    {
+     "name": "Royal Petrol",
+     "stations": null,
+     "prices": {
+      "ai92": 257,
+      "ai95": 324,
+      "ai98": 365,
+      "dt": 359
      }
     }
    ]
