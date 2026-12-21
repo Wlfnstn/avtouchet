@@ -1,6 +1,6 @@
 {
  "date": "2026-12-21",
- "fetched": "2026-12-21T10:59+05:00",
+ "fetched": "2026-12-21T16:43+05:00",
  "source": "creditbureau.kz",
  "sourceUrl": "https://creditbureau.kz/gas-stations/",
  "avg": {
@@ -86,28 +86,6 @@
       "ai95": 188,
       "ai98": 196,
       "dt": 185
-     }
-    }
-   ]
-  },
-  "shymkent": {
-   "name": "Шымкент",
-   "date": "2026-12-21",
-   "avg": {
-    "ai92": 166,
-    "ai95": 186,
-    "ai98": 199,
-    "dt": 181
-   },
-   "networks": [
-    {
-     "name": "Qazaq Oil",
-     "stations": null,
-     "prices": {
-      "ai92": 166,
-      "ai95": 186,
-      "ai98": 199,
-      "dt": 181
      }
     }
    ]
@@ -247,28 +225,6 @@
       "ai95": 189,
       "ai98": 199,
       "dt": 185
-     }
-    }
-   ]
-  },
-  "uralsk": {
-   "name": "Уральск",
-   "date": "2026-12-21",
-   "avg": {
-    "ai92": 166,
-    "ai95": 180,
-    "ai98": 199,
-    "dt": 181
-   },
-   "networks": [
-    {
-     "name": "Qazaq Oil",
-     "stations": null,
-     "prices": {
-      "ai92": 166,
-      "ai95": 180,
-      "ai98": 199,
-      "dt": 181
      }
     }
    ]
