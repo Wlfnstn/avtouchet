@@ -1,6 +1,6 @@
 {
  "date": "2026-12-27",
- "fetched": "2026-12-27T10:40+05:00",
+ "fetched": "2026-12-27T22:50+05:00",
  "source": "creditbureau.kz",
  "sourceUrl": "https://creditbureau.kz/gas-stations/",
  "avg": {
@@ -90,28 +90,6 @@
     }
    ]
   },
-  "shymkent": {
-   "name": "Шымкент",
-   "date": "2026-12-27",
-   "avg": {
-    "ai92": 166,
-    "ai95": 186,
-    "ai98": 199,
-    "dt": 181
-   },
-   "networks": [
-    {
-     "name": "Qazaq Oil",
-     "stations": null,
-     "prices": {
-      "ai92": 166,
-      "ai95": 186,
-      "ai98": 199,
-      "dt": 181
-     }
-    }
-   ]
-  },
   "karaganda": {
    "name": "Караганда",
    "date": "2026-12-27",
@@ -130,28 +108,6 @@
       "ai95": 189,
       "ai98": 199,
       "dt": 186
-     }
-    }
-   ]
-  },
-  "aktobe": {
-   "name": "Актобе",
-   "date": "2026-12-27",
-   "avg": {
-    "ai92": 160,
-    "ai95": 174,
-    "ai98": 193,
-    "dt": 184
-   },
-   "networks": [
-    {
-     "name": "Qazaq Oil",
-     "stations": 20,
-     "prices": {
-      "ai92": 160,
-      "ai95": 174,
-      "ai98": 193,
-      "dt": 184
      }
     }
    ]
@@ -313,28 +269,6 @@
       "ai95": 324,
       "ai98": 365,
       "dt": 359
-     }
-    }
-   ]
-  },
-  "taraz": {
-   "name": "Тараз",
-   "date": "2026-12-27",
-   "avg": {
-    "ai92": 257,
-    "ai95": 307,
-    "dt": 363,
-    "gas": 107
-   },
-   "networks": [
-    {
-     "name": "Royal Petrol",
-     "stations": null,
-     "prices": {
-      "ai92": 257,
-      "ai95": 307,
-      "dt": 363,
-      "gas": 107
      }
     }
    ]
