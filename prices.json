@@ -1,6 +1,6 @@
 {
  "date": "2026-12-30",
- "fetched": "2026-12-30T11:27+05:00",
+ "fetched": "2026-12-30T14:30+05:00",
  "source": "creditbureau.kz",
  "sourceUrl": "https://creditbureau.kz/gas-stations/",
  "avg": {
@@ -34,40 +34,6 @@
   }
  ],
  "cities": {
-  "almaty": {
-   "name": "Алматы",
-   "date": "2026-12-30",
-   "avg": {
-    "ai92": 212,
-    "ai95": 256,
-    "ai98": 365,
-    "dt": 274,
-    "gas": 112
-   },
-   "networks": [
-    {
-     "name": "Royal Petrol",
-     "stations": 39,
-     "prices": {
-      "ai92": 255,
-      "ai95": 322,
-      "ai98": 365,
-      "dt": 359,
-      "gas": 112
-     }
-    },
-    {
-     "name": "Qazaq Oil",
-     "stations": 31,
-     "prices": {
-      "ai92": 169,
-      "ai95": 190,
-      "ai98": 199,
-      "dt": 188
-     }
-    }
-   ]
-  },
   "astana": {
    "name": "Астана",
    "date": "2026-12-30",
@@ -130,6 +96,28 @@
       "ai95": 189,
       "ai98": 199,
       "dt": 186
+     }
+    }
+   ]
+  },
+  "aktobe": {
+   "name": "Актобе",
+   "date": "2026-12-30",
+   "avg": {
+    "ai92": 160,
+    "ai95": 174,
+    "ai98": 193,
+    "dt": 184
+   },
+   "networks": [
+    {
+     "name": "Qazaq Oil",
+     "stations": 20,
+     "prices": {
+      "ai92": 160,
+      "ai95": 174,
+      "ai98": 193,
+      "dt": 184
      }
     }
    ]
@@ -251,6 +239,28 @@
     }
    ]
   },
+  "kostanaj": {
+   "name": "Костанай",
+   "date": "2026-12-30",
+   "avg": {
+    "ai92": 174,
+    "ai95": 187,
+    "ai98": 199,
+    "dt": 186
+   },
+   "networks": [
+    {
+     "name": "Qazaq Oil",
+     "stations": null,
+     "prices": {
+      "ai92": 174,
+      "ai95": 187,
+      "ai98": 199,
+      "dt": 186
+     }
+    }
+   ]
+  },
   "taldykorgan": {
    "name": "Талдыкорган",
    "date": "2026-12-30",
@@ -269,28 +279,6 @@
       "ai95": 324,
       "ai98": 365,
       "dt": 359
-     }
-    }
-   ]
-  },
-  "taraz": {
-   "name": "Тараз",
-   "date": "2026-12-30",
-   "avg": {
-    "ai92": 257,
-    "ai95": 307,
-    "dt": 363,
-    "gas": 107
-   },
-   "networks": [
-    {
-     "name": "Royal Petrol",
-     "stations": null,
-     "prices": {
-      "ai92": 257,
-      "ai95": 307,
-      "dt": 363,
-      "gas": 107
      }
     }
    ]
