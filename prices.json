@@ -1,6 +1,6 @@
 {
  "date": "2027-01-01",
- "fetched": "2027-01-01T10:48+05:00",
+ "fetched": "2027-01-01T13:40+05:00",
  "source": "creditbureau.kz",
  "sourceUrl": "https://creditbureau.kz/gas-stations/",
  "avg": {
@@ -152,28 +152,6 @@
       "ai95": 174,
       "ai98": 193,
       "dt": 184
-     }
-    }
-   ]
-  },
-  "atyrau": {
-   "name": "Атырау",
-   "date": "2027-01-01",
-   "avg": {
-    "ai92": 159,
-    "ai95": 180,
-    "ai98": 194,
-    "dt": 179
-   },
-   "networks": [
-    {
-     "name": "Qazaq Oil",
-     "stations": null,
-     "prices": {
-      "ai92": 159,
-      "ai95": 180,
-      "ai98": 194,
-      "dt": 179
      }
     }
    ]
